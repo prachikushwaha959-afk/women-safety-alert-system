@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8f7">
+  <meta name="description" content="A thoughtful women’s safety website with India helplines, trusted contacts, an SOS practice timer, and private location tracking.">
+  <title>SafeCircle — A safety companion for every journey</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SafeCircle home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4.5 33 9.3v9.4c0 8.2-5.5 13.7-13 17-7.5-3.3-13-8.8-13-17V9.3L20 4.5Z"/><path d="m13.5 20.3 4.5 4.4 9-9.2"/></svg></span>
+      <span class="brand-copy"><strong>SafeCircle</strong><small>WOMEN’S SAFETY COMPANION</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a><a href="#helplines">Helplines</a><a href="#location">Location</a><a href="#my-circle">My circle</a><a href="#safety-guide">Safety guide</a>
+    </nav>
+    <div class="header-actions"><span class="demo-pill"><span class="live-dot" aria-hidden="true"></span> Demo website</span><button class="header-privacy" id="privacy-info-button" type="button"><span aria-hidden="true">◈</span> Privacy</button></div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-flower" aria-hidden="true">✿</span> YOUR SAFETY, YOUR WAY</p>
+        <h1 id="hero-title">A little more ready<br><span>for every journey.</span></h1>
+        <p class="hero-description">A calm place to find trusted people, useful help numbers, and a plan that feels right for you.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#helplines">See help numbers <span aria-hidden="true">↗</span></a><button class="button button-light" id="hero-start-sos" type="button"><span class="button-play" aria-hidden="true">▶</span> Try the SOS demo</button></div>
+        <div class="hero-promises"><span><i aria-hidden="true">✓</i> Private by default</span><span><i aria-hidden="true">✓</i> You stay in control</span></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-halo halo-one"></div><div class="hero-halo halo-two"></div><span class="hero-star star-one">✦</span><span class="hero-star star-two">✧</span>
+        <div class="journey-card">
+          <div class="journey-card-top"><span class="journey-tag"><i></i> YOUR JOURNEY PLAN</span><span class="journey-more">•••</span></div>
+          <svg class="journey-map" viewBox="0 0 440 205" preserveAspectRatio="xMidYMid slice">
+            <rect width="440" height="205" rx="15" fill="#edf2e8"/>
+            <path d="M-10 45 100 72 186 34 285 68 455 22M-8 166 95 130 210 170 316 112 452 148M82-10 118 54 92 126 142 218M292-8 258 58 310 120 270 214M383-10 340 58 378 114 342 208" fill="none" stroke="#fff" stroke-width="12"/>
+            <path d="M-10 45 100 72 186 34 285 68 455 22M-8 166 95 130 210 170 316 112 452 148M82-10 118 54 92 126 142 218M292-8 258 58 310 120 270 214M383-10 340 58 378 114 342 208" fill="none" stroke="#ddcfc2" stroke-width="2"/>
+            <path d="M80 152c38 0 35-69 89-69s57 51 98 51 35-61 76-61" fill="none" stroke="#7ba999" stroke-dasharray="5 6" stroke-linecap="round" stroke-width="4"/>
+            <circle cx="81" cy="152" r="9" fill="#fff"/><circle cx="81" cy="152" r="5" fill="#71a28e"/>
+            <path d="M344 45c-14 0-25 11-25 25 0 17 25 42 25 42s25-25 25-42c0-14-11-25-25-25Z" fill="#d77582"/><circle cx="344" cy="70" r="8" fill="#fff"/>
+            <text x="34" y="188" fill="#879684" font-size="9" font-weight="700" letter-spacing="1.2">START</text><text x="321" y="132" fill="#879684" font-size="9" font-weight="700" letter-spacing="1.2">DESTINATION</text>
+          </svg>
+          <div class="journey-card-bottom"><span class="journey-pin">⌖</span><span><strong>Your route stays yours</strong><small>Illustration only · no location loaded</small></span><span class="journey-arrow">↗</span></div>
+        </div>
+        <div class="floating-shield"><svg viewBox="0 0 40 40"><path d="M20 4.5 33 9.3v9.4c0 8.2-5.5 13.7-13 17-7.5-3.3-13-8.8-13-17V9.3L20 4.5Z"/><path d="m13.5 20.3 4.5 4.4 9-9.2"/></svg></div>
+        <div class="floating-note"><span class="note-heart">♡</span><span><strong>Small steps add up</strong><small>Make a plan that’s yours</small></span></div>
+      </div>
+      <span class="hero-petal petal-one" aria-hidden="true">✿</span><span class="hero-petal petal-two" aria-hidden="true">✦</span>
+    </section>
+
+    <section class="urgent-banner" aria-label="Emergency information">
+      <div class="urgent-icon" aria-hidden="true">!</div><div class="urgent-message"><strong>Need urgent help in India?</strong><span>112 is the nationwide number for police, fire, ambulance, and other emergencies.</span></div>
+      <button class="copy-button urgent-copy" type="button" data-number="112"><span aria-hidden="true">▢</span> Copy 112</button>
+      <a class="urgent-source" href="https://www.mha.gov.in/emergency-response-support-system-erss" target="_blank" rel="noopener noreferrer">Official details ↗</a>
+    </section>
+    <p class="urgent-caption">If you are in immediate danger, use your phone to contact emergency services or someone you trust. This demo never places calls or sends messages.</p>
+
+    <section class="intro-section" id="how-it-works" aria-labelledby="how-title">
+      <div class="section-heading"><div><p class="eyebrow">A SIMPLE PLACE TO START</p><h2 id="how-title">Your safety plan, made simpler</h2></div><p>Helpful tools for planning ahead. You choose what to use and when.</p></div>
+      <div class="steps-grid">
+        <article class="step-card step-lilac"><span class="step-number">01</span><span class="step-icon" aria-hidden="true">♡</span><h3>Build your circle</h3><p>Save a few trusted people in this browser, so their details are easy for you to find.</p><a href="#my-circle">Add trusted people <span aria-hidden="true">→</span></a></article>
+        <article class="step-card step-peach"><span class="step-number">02</span><span class="step-icon" aria-hidden="true">✳</span><h3>Know your options</h3><p>Keep India’s emergency, women’s support, and child helpline numbers close by.</p><a href="#helplines">See help numbers <span aria-hidden="true">→</span></a></article>
+        <article class="step-card step-mint"><span class="step-number">03</span><span class="step-icon" aria-hidden="true">⌖</span><h3>Practice your plan</h3><p>Try the cancelable SOS countdown and an optional location session on your device.</p><a href="#practice">Explore the tools <span aria-hidden="true">→</span></a></article>
+      </div>
+    </section>
+
+    <section class="practice-section" id="practice" aria-label="Interactive safety tools">
+      <div class="section-heading"><div><p class="eyebrow">TRY IT OUT · DEMO ONLY</p><h2>Practice in your own time</h2></div><p>These tools stay in this browser. They don’t alert or contact anyone.</p></div>
+      <div class="tools-grid">
+        <article class="sos-card" aria-labelledby="sos-title">
+          <div class="sos-art" aria-hidden="true"><span class="sos-ring ring-a"></span><span class="sos-ring ring-b"></span><span class="sos-orb">!</span><span class="sos-spark">✦</span></div>
+          <div class="sos-content"><span class="tool-label"><i></i> PRACTICE MODE</span><p class="tool-kicker">A MOMENT TO REHEARSE</p><h3 id="sos-title">Try the SOS<br>countdown</h3><p>Start a timer, see how it feels, and cancel whenever you want. Nothing gets sent.</p>
+            <div class="countdown-control"><label for="countdown-duration">Countdown length</label><div class="select-wrap"><select id="countdown-duration" aria-label="Choose countdown duration"><option value="5">5 seconds</option><option value="10" selected>10 seconds</option><option value="15">15 seconds</option><option value="20">20 seconds</option></select><span aria-hidden="true">⌄</span></div></div>
+            <button class="sos-button" id="start-sos" type="button"><span class="sos-button-icon" aria-hidden="true">!</span> Start SOS demo <span class="button-arrow" aria-hidden="true">↗</span></button>
+            <p class="sos-footnote">No call · No message · No alert</p>
+          </div>
+        </article>
+
+        <article class="location-card" id="location" aria-labelledby="location-title">
+          <div class="location-top"><div><p class="eyebrow">OPTIONAL · YOUR CHOICE</p><h3 id="location-title">Your location session</h3></div><span class="location-icon" aria-hidden="true">⌖</span></div>
+          <p class="location-lead">Only start when you want to see your device’s location here.</p>
+          <div class="location-state" id="tracking-status" role="status" aria-live="polite"><span class="state-dot" id="tracking-indicator" aria-hidden="true"></span><div><strong id="tracking-label">Location is off</strong><small id="tracking-updated">Nothing is being requested or tracked.</small></div></div>
+          <div class="coordinates-grid" id="coordinates-grid" hidden><div><span>LATITUDE</span><strong id="current-latitude">—</strong></div><div><span>LONGITUDE</span><strong id="current-longitude">—</strong></div><div><span>ACCURACY</span><strong id="current-accuracy">—</strong></div></div>
+          <div class="location-trail" id="location-trail" hidden><div class="trail-heading"><strong>Recent updates</strong><span>THIS SESSION ONLY</span></div><ol id="trail-list"></ol></div>
+          <div class="location-illustration" aria-hidden="true"><div class="location-grid"></div><span class="location-road loc-road-one"></span><span class="location-road loc-road-two"></span><span class="location-route"></span><span class="location-pin"><span></span></span><span class="location-off-label map-off-label">LOCATION OFF</span></div>
+          <p class="location-copy">Your browser asks permission first. Updates stay in this tab, are never sent or saved, and stop when you end the session.</p>
+          <div class="location-actions"><button class="button button-purple" id="start-tracking" type="button"><span aria-hidden="true">⌖</span> Start private session</button><button class="button button-outline location-stop" id="stop-tracking" type="button" hidden>Stop and clear session</button></div>
+          <p class="location-note">Up to five recent readings · No background tracking · Stop any time</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="helplines-section" id="helplines" aria-labelledby="helplines-title">
+      <div class="section-heading"><div><p class="eyebrow">INDIA · OFFICIAL SUPPORT</p><h2 id="helplines-title">Help numbers to keep close</h2></div><p>Numbers for reference, with links to official information. Use your phone to call.</p></div>
+      <div class="helplines-grid">
+        <article class="helpline-card emergency-card"><div class="helpline-top"><span class="helpline-icon" aria-hidden="true">✦</span><span class="helpline-tag">URGENT · ANY EMERGENCY</span></div><p class="helpline-type">Emergency Response</p><strong class="helpline-number">112</strong><p class="helpline-description">Nationwide emergency help for police, fire, ambulance, and other emergencies.</p><div class="helpline-bottom"><button class="copy-button" type="button" data-number="112">Copy number</button><a href="https://www.mha.gov.in/emergency-response-support-system-erss" target="_blank" rel="noopener noreferrer">Ministry of Home Affairs ↗</a></div></article>
+        <article class="helpline-card women-card"><div class="helpline-top"><span class="helpline-icon" aria-hidden="true">♡</span><span class="helpline-tag">WOMEN’S SUPPORT</span></div><p class="helpline-type">Women Helpline</p><strong class="helpline-number">181</strong><p class="helpline-description">Toll-free support, information, and referrals. Availability can vary by State or UT.</p><div class="helpline-bottom"><button class="copy-button" type="button" data-number="181">Copy number</button><a href="https://www.wcd.gov.in/women/help" target="_blank" rel="noopener noreferrer">Ministry of WCD ↗</a></div></article>
+        <article class="helpline-card child-card"><div class="helpline-top"><span class="helpline-icon" aria-hidden="true">✿</span><span class="helpline-tag">CHILD SUPPORT</span></div><p class="helpline-type">Child Helpline</p><strong class="helpline-number">1098</strong><p class="helpline-description">24-hour support for children who need care or protection; integrated with 112.</p><div class="helpline-bottom"><button class="copy-button" type="button" data-number="1098">Copy number</button><a href="https://www.wcd.gov.in/child/child-helpline" target="_blank" rel="noopener noreferrer">Ministry of WCD ↗</a></div></article>
+      </div>
+      <p class="helpline-footnote"><span aria-hidden="true">ⓘ</span> Check the official 181 page for availability in your area. For immediate danger in India, 112 is the general emergency number.</p>
+    </section>
+
+    <section class="community-section" aria-label="Trusted contacts and safety guide">
+      <article class="contacts-card" id="my-circle" aria-labelledby="contacts-title">
+        <div class="contacts-heading"><div><p class="eyebrow">PEOPLE YOU TRUST</p><h2 id="contacts-title">Your circle</h2></div><button class="add-contact-button" id="add-contact" type="button"><span aria-hidden="true">＋</span> Add a person</button></div>
+        <p class="contacts-intro">Keep trusted people easy for you to find. This demo won’t contact them.</p>
+        <div class="contact-list" id="contact-list" aria-live="polite"></div>
+        <p class="contacts-privacy"><span aria-hidden="true">◈</span> Contact details are stored in this browser only.</p>
+      </article>
+      <article class="guide-card" id="safety-guide" aria-labelledby="guide-title">
+        <div class="guide-heading"><div><p class="eyebrow">GENTLE REMINDERS</p><h2 id="guide-title">Make a plan that feels like yours</h2></div><span class="guide-flower" aria-hidden="true">✿</span></div>
+        <div class="guide-list">
+          <div class="guide-row"><span>01</span><div><strong>Choose someone to check in with</strong><p>Share plans with a trusted person when it feels right.</p></div></div>
+          <div class="guide-row"><span>02</span><div><strong>Agree on a simple check-in</strong><p>Pick a time and a phrase to ask for a call or help.</p></div></div>
+          <div class="guide-row"><span>03</span><div><strong>Know the options around you</strong><p>Keep local help numbers close and your phone charged.</p></div></div>
+        </div>
+        <p class="guide-signoff">Take what helps. Leave what doesn’t.</p>
+      </article>
+    </section>
+
+    <section class="closing-banner"><div><p class="eyebrow">YOU’RE IN CHARGE</p><h2>Preparedness can feel peaceful.</h2><p>Explore your options. Choose the steps that work for you.</p></div><a class="button button-dark" href="#helplines">See help numbers <span aria-hidden="true">↑</span></a><span class="closing-flower" aria-hidden="true">✿</span></section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#home"><span class="brand-mark mini" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4.5 33 9.3v9.4c0 8.2-5.5 13.7-13 17-7.5-3.3-13-8.8-13-17V9.3L20 4.5Z"/><path d="m13.5 20.3 4.5 4.4 9-9.2"/></svg></span><strong>SafeCircle</strong></a><p>A student learning project · India helpline information linked to official sources</p><button type="button" id="footer-privacy">Privacy &amp; safety notes</button></footer>
+
+  <dialog class="app-dialog" id="sos-dialog" aria-labelledby="dialog-title"><div class="dialog-content"><button class="icon-button dialog-close" type="button" aria-label="Close dialog">×</button><div class="dialog-icon" aria-hidden="true">!</div><p class="eyebrow">PRACTICE MODE</p><h2 id="dialog-title">SOS demo is counting down</h2><p class="dialog-description" id="dialog-description">This is only a local simulation. Nothing is being sent.</p><div class="countdown-number" id="countdown-number" aria-live="assertive">10</div><p class="countdown-label" id="countdown-label">seconds until the demo completes</p><button class="cancel-button" id="cancel-sos" type="button">Cancel demo</button><p class="dialog-safety-note">No emergency services or contacts are notified.</p></div></dialog>
+  <dialog class="app-dialog contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title"><form class="contact-form" id="contact-form" method="dialog"><button class="icon-button dialog-close" id="close-contact-dialog" type="button" aria-label="Close dialog">×</button><p class="eyebrow">YOUR CIRCLE</p><h2 id="contact-dialog-title">Add someone you trust</h2><p class="dialog-description">These details stay in this browser. SafeCircle will not contact them.</p><input type="hidden" id="contact-id"><label for="contact-name">Name <span aria-hidden="true">*</span></label><input id="contact-name" name="name" type="text" maxlength="60" autocomplete="name" required placeholder="e.g. Sam Rivera"><label for="contact-relationship">How you know them</label><input id="contact-relationship" name="relationship" type="text" maxlength="40" placeholder="e.g. Friend"><label for="contact-phone">Phone number <span class="optional-label">optional</span></label><input id="contact-phone" name="phone" type="tel" maxlength="30" autocomplete="tel" placeholder="For your own reference"><p class="form-error" id="contact-form-error" role="alert" hidden></p><div class="form-actions"><button class="button button-outline" id="cancel-contact" type="button">Cancel</button><button class="button button-purple" type="submit">Save person</button></div></form></dialog>
+  <dialog class="app-dialog privacy-dialog" id="privacy-dialog" aria-labelledby="privacy-title"><div class="privacy-dialog-content"><button class="icon-button dialog-close" type="button" aria-label="Close dialog">×</button><div class="dialog-icon privacy-dialog-icon" aria-hidden="true">◈</div><p class="eyebrow">CLEAR BY DESIGN</p><h2 id="privacy-title">Your information stays yours</h2><ul class="privacy-list"><li><strong>Contacts:</strong> saved in this browser’s local storage only.</li><li><strong>Location:</strong> requested only when you start a session; up to five recent readings stay in this tab’s memory and clear when you stop or close the tab.</li><li><strong>Helplines:</strong> numbers are shown for reference. Copying a number does not call anyone.</li><li><strong>SOS:</strong> a countdown simulation only. It never calls or messages anyone.</li></ul><button class="button button-purple privacy-ok" type="button">Got it</button></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
